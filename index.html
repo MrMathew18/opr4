@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <title>TITANIC v/s ICEBERG</title>
+        <style>
+            body {
+                font-family: sans-serif;
+                color: #333;
+                background: #fcfeff;
+            }
+
+            div {
+                width: min(95%, 700px);
+                margin: 0 auto;
+            }
+
+            header {
+                text-align: center;
+            }
+
+            header svg {
+                width: 75%;
+            }
+
+            h1 {
+                font-size: 2rem;
+                font-weight: 200;
+            }
+
+            p {
+                margin: 0.9rem 0.3rem;
+            }
+
+            footer {
+                border-top: 1px solid #eee;
+                margin-top: 3rem;
+                padding-bottom: 3rem;
+            }
+        </style>
+    </head>
+    <body>
+        <div>
+
+            <header>
+                <!-- Ícono SVG del iceberg -->
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke="#111" stroke-width="2">
+                    <polygon points="200,20 250,100 300,150 250,350 200,380 125,275 90,200 100,125 180,25" />
+                    <line x1="10" y1="100" x2="390" y2="100" />
+                </svg>
+
+                <h1>TITANIC v/s ICEBERG</h1>
+            </header>
+
+            <main>
+                <!-- El número de pasajeros se escribe aquí con JavaScript -->
+                <p>Usaremos datos disponibles en línea. Con ellos visualizaremos el destino de las <span id="total"></span> personas a bordo del Titanic, divididas en tres clases:</p>
+
+                <!-- El gráfico de barras se dibuja aquí con JavaScript -->
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 892 150">
+                    <g id="grafico"></g>
+                </svg>
+
+                <h2>Detalles de sobrevivientes en Primera clase</h2>
+
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 40">
+                    <g id="graficomuertos1"></g>
+                </svg>
+
+                <h2>Detalles de sobrevivientes en Segunda clase</h2>
+
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 35">
+                    <g id="graficomuertos2"></g>
+                </svg>
+
+                <h2>Detalles de sobrevivientes en Tercera clase</h2>
+
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 492 85">
+                    <g id="graficomuertos3"></g>
+                </svg>
+
+                </main>
+
+            <footer>
+                <p>OPR — Matias Reyes Sánchez</p>
+            </footer>
+
+        </div>
+
+        <!-- Librería para leer archivos CSV -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+
+        <script src="programa.js"></script>
+    </body>
+</html>
